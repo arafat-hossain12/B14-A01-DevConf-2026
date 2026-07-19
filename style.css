@@ -37,3 +37,32 @@ font-family: Arial, sans-serif;
     font-weight: bold;
     cursor: pointer;
 }
+.hero{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url('./images/hero-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 120px 20px;
+}
+.hero-heading {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+.hero-text {
+    font-size: 16px;
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    line-height: 1.6;
+}
+.hero-btn {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 14px 30px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
