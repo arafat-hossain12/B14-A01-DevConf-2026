@@ -14,8 +14,18 @@ font-family: Arial, sans-serif;
 
 }
 .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 22px;
     font-weight: bold;
-    font-size: 20px;
+}
+.logo img {
+    width: 40px;
+    height: 40px;
+}
+.logo pan {
+    color: #6b5b73;
 }
 .menu ul {
     display: flex;
@@ -106,4 +116,100 @@ font-family: Arial, sans-serif;
     margin: 0 20px 20px 20px;
     color: #666666;
     font-size: 14px;
+}
+.pricing {
+    text-align: center;
+    padding: 80px 60px;
+    background-color: #f8f9fa;
+}
+.pricing-section-heading {
+    font-size: 36px;
+    margin-bottom: 50px;
+}
+.pricing-cards {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+.pricing-card {
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    padding: 30px;
+    width: 320px;
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+.pricing-card:hover {
+    transition: translatey(-5px);
+}
+.pricing-card h3 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.pricing-card .price {
+    font-size: 48px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 20px;
+    line-height: 1;
+}
+.pricing-card .price span {
+    font-size: 14px;
+    color: #666666;
+    display: block;
+    margin-left: 5px;
+}
+.pricing-card .features {
+    list-style: none;
+    margin-bottom: 30px;
+}
+.pricing-card .features li {
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    color: #666666;
+    font-size: 14px;
+}
+.pricing-card .features li:last-child {
+    border-bottom: none;
+}
+.pricing-btn {
+    width: 100%;
+    background-color: #f0f0f0;
+    color: #333333;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 14px;
+}
+.pricing-card-pro {
+background-color: #1f2937;
+color: white;
+border: none;
+transform: scale(1.05);
+}
+.pricing-card-pro h3 {
+    color: white;
+}
+.pricing-card-pro .price {
+    color: #fbbf24;
+}
+.pricing-card-pro .price span {
+    color: #d1d5db;
+}
+.pricing-card-pro .featuresli {
+    color: #d1d5db;
+    border-bottom-color: #374151;
+}
+.pricing-btn-pro {
+    background-color: #2563eb;
+    color: white;
+}
+.pricing-card-pro:hover {
+    background-color: #1d4ed8;
+}
+.pricing-btn:hover {
+    background-color: #e5e5e5;
 }
